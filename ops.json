@@ -23,8 +23,8 @@
   },
   "alert": {
     "issue": 6,
-    "signature": "missed_questions=47148, 47149, 47150",
+    "signature": "missed_questions=47148, 47149, 47150, 47151, 47152",
     "opened_at": "2026-12-01T19:05:32.316Z",
-    "last_problem_at": "2026-12-01T19:05:32.316Z"
+    "last_problem_at": "2026-12-01T19:20:29.418Z"
   }
 }
