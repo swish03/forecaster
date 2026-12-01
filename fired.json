@@ -1240,5 +1240,25 @@
     "tournament": "minibench",
     "kit_ref": "b544f8d4bd636d38d4f25db03ede677cbe26a767",
     "method_version": "1.3"
+  },
+  "47127": {
+    "first_fired_at": "2026-12-01T04:50:31.659Z",
+    "last_fired_at": "2026-12-01T04:50:31.659Z",
+    "count": 1,
+    "closes_at": "2026-12-01T06:54:24.000Z",
+    "tournament": "minibench",
+    "kit_ref": "b544f8d4bd636d38d4f25db03ede677cbe26a767",
+    "method_version": "1.3",
+    "pending": true
+  },
+  "47129": {
+    "first_fired_at": "2026-12-01T04:50:31.659Z",
+    "last_fired_at": "2026-12-01T04:50:31.659Z",
+    "count": 1,
+    "closes_at": "2026-12-01T07:12:10.000Z",
+    "tournament": "minibench",
+    "kit_ref": "b544f8d4bd636d38d4f25db03ede677cbe26a767",
+    "method_version": "1.3",
+    "pending": true
   }
 }
