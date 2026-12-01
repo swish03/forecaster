@@ -1273,5 +1273,13 @@
     "hash": "ffec3108b0c7e8c6ddc150e0665eea70fda3ff1517925e33c4f462a5a06e6e3c",
     "revision": 1,
     "http": 201
+  },
+  "47140": {
+    "status": "in_flight",
+    "at": "2026-12-01T10:40:08.088Z",
+    "hash": "3bac8be660182524c6f60833af0be15a2782269f373cc39e065e3e4e61eae772",
+    "revision": 1,
+    "attempts": 1,
+    "forbidden": 0
   }
 }
