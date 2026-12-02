@@ -19,13 +19,12 @@
   "live_seen_at": "2026-12-02T06:05:38.109Z",
   "fires": {
     "day": "2026-12-02",
-    "count": 1
+    "count": 2
   },
   "alert": {
     "issue": 6,
     "signature": "missed_questions=47148, 47149, 47150, 47151, 47152, 47153",
     "opened_at": "2026-12-01T19:05:32.316Z",
     "last_problem_at": "2026-12-02T06:35:28.129Z"
-  },
-  "hold_since": "2026-12-02T06:05:38.109Z"
+  }
 }
