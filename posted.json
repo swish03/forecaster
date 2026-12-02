@@ -50,12 +50,12 @@
     "reason": "closing_too_soon"
   },
   "46505": {
-    "status": "in_flight",
-    "at": "2026-12-02T15:58:30.076Z",
+    "status": "posted",
+    "posted_at": "2026-12-02T15:58:39.398Z",
+    "attempts": 1,
     "hash": "bb29c4c50be4af4d53295bc44660e20247a3bdf754641fae6ad9c6dc6dd1206b",
     "revision": 1,
-    "attempts": 1,
-    "forbidden": 0
+    "http": 201
   },
   "46719": {
     "status": "posted",
