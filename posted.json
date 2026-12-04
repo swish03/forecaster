@@ -1003,12 +1003,12 @@
     "http": 201
   },
   "47073": {
-    "status": "in_flight",
-    "at": "2026-12-04T00:48:00.276Z",
+    "status": "posted",
+    "posted_at": "2026-12-04T00:48:09.476Z",
+    "attempts": 1,
     "hash": "08b3c8172d22b211b6a246914595f9835cdcd85a9df2cd795ce5ba719832435b",
     "revision": 1,
-    "attempts": 1,
-    "forbidden": 0
+    "http": 201
   },
   "47090": {
     "status": "posted",
