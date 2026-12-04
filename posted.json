@@ -1519,5 +1519,13 @@
     "hash": "da4af6bebe30a475490c6ea37dd8bb8f4bbd6a18c9f87c5914bd4f1190c5cbe3",
     "revision": 1,
     "http": 201
+  },
+  "47171": {
+    "status": "in_flight",
+    "at": "2026-12-04T12:47:18.348Z",
+    "hash": "c7e74a5f488692909ee87498c40721f5ad91810fb58bec6442fcad19592da5fe",
+    "revision": 1,
+    "attempts": 1,
+    "forbidden": 0
   }
 }
