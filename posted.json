@@ -1042,6 +1042,14 @@
     "revision": 1,
     "http": 201
   },
+  "47077": {
+    "status": "in_flight",
+    "at": "2026-12-05T09:57:22.229Z",
+    "hash": "90e2d679c5f4f83a632b0af4205c9c18f0d00c1718db4d763588ed54d5676534",
+    "revision": 1,
+    "attempts": 1,
+    "forbidden": 0
+  },
   "47090": {
     "status": "posted",
     "posted_at": "2026-11-30T18:52:26.181Z",
