@@ -1673,5 +1673,11 @@
     "hash": "17350a98d24b288d24485245e03a76685d23358877ac330707020b9e43c2c85b",
     "revision": 1,
     "http": 201
+  },
+  "47188": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-09T17:20:53.176Z",
+    "hash": null,
+    "reason": "closing_too_soon"
   }
 }
