@@ -21,5 +21,11 @@
     "day": "2026-12-09",
     "count": 2
   },
-  "hold_since": "2026-12-09T03:05:34.239Z"
+  "hold_since": "2026-12-09T03:05:34.239Z",
+  "alert": {
+    "issue": 7,
+    "signature": "missed_questions=47085, 47086",
+    "opened_at": "2026-12-09T03:05:34.239Z",
+    "last_problem_at": "2026-12-09T03:05:34.239Z"
+  }
 }
