@@ -23,8 +23,8 @@
   },
   "alert": {
     "issue": 7,
-    "signature": "missed_questions=47188, 47189, 47190, 47191;wake_setup=HTTP 403",
+    "signature": "missed_questions=47188, 47189, 47190, 47191, 47192",
     "opened_at": "2026-12-09T03:05:34.239Z",
-    "last_problem_at": "2026-12-10T14:05:29.592Z"
+    "last_problem_at": "2026-12-10T14:20:30.050Z"
   }
 }
