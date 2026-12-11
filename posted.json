@@ -1733,5 +1733,11 @@
     "at": "2026-12-11T20:20:26.617Z",
     "hash": null,
     "reason": "closing_too_soon"
+  },
+  "47198": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-11T23:20:37.530Z",
+    "hash": null,
+    "reason": "closing_too_soon"
   }
 }
