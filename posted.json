@@ -1680,6 +1680,12 @@
     "hash": null,
     "reason": "closing_too_soon"
   },
+  "47184": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-13T17:20:28.424Z",
+    "hash": null,
+    "reason": "closing_too_soon"
+  },
   "47188": {
     "status": "skipped_unforecast",
     "at": "2026-12-09T17:20:53.176Z",
@@ -1761,6 +1767,12 @@
   "47201": {
     "status": "skipped_unforecast",
     "at": "2026-12-13T11:20:29.475Z",
+    "hash": null,
+    "reason": "closing_too_soon"
+  },
+  "47220": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-13T17:20:28.424Z",
     "hash": null,
     "reason": "closing_too_soon"
   }
