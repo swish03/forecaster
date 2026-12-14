@@ -23,9 +23,9 @@
   },
   "alert": {
     "issue": 7,
-    "signature": "missed_questions=47184, 47201, 47220, 47319, 47320, 47321, 47322, 47323, 47324, 47325, 47326;wake_setup=HTTP 403",
+    "signature": "missed_questions=47184, 47201, 47220, 47319, 47320, 47321, 47322, 47323, 47324, 47325, 47326, 47327;wake_setup=HTTP 403",
     "opened_at": "2026-12-09T03:05:34.239Z",
-    "last_problem_at": "2026-12-14T07:05:38.436Z"
+    "last_problem_at": "2026-12-14T07:20:29.042Z"
   },
   "hold_since": "2026-12-14T01:35:25.977Z"
 }
