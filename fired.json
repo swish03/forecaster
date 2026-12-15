@@ -1798,55 +1798,5 @@
     "tournament": "fall-futureeval-2026",
     "kit_ref": "b544f8d4bd636d38d4f25db03ede677cbe26a767",
     "method_version": "1.3"
-  },
-  "47350": {
-    "first_fired_at": "2026-12-15T02:50:35.937Z",
-    "last_fired_at": "2026-12-15T02:50:35.937Z",
-    "count": 1,
-    "closes_at": "2026-12-15T03:48:59.000Z",
-    "tournament": "minibench",
-    "kit_ref": "b544f8d4bd636d38d4f25db03ede677cbe26a767",
-    "method_version": "1.3",
-    "pending": true
-  },
-  "47351": {
-    "first_fired_at": "2026-12-15T02:50:35.937Z",
-    "last_fired_at": "2026-12-15T02:50:35.937Z",
-    "count": 1,
-    "closes_at": "2026-12-15T04:23:37.000Z",
-    "tournament": "minibench",
-    "kit_ref": "b544f8d4bd636d38d4f25db03ede677cbe26a767",
-    "method_version": "1.3",
-    "pending": true
-  },
-  "47352": {
-    "first_fired_at": "2026-12-15T02:50:35.937Z",
-    "last_fired_at": "2026-12-15T02:50:35.937Z",
-    "count": 1,
-    "closes_at": "2026-12-15T04:36:08.000Z",
-    "tournament": "minibench",
-    "kit_ref": "b544f8d4bd636d38d4f25db03ede677cbe26a767",
-    "method_version": "1.3",
-    "pending": true
-  },
-  "47353": {
-    "first_fired_at": "2026-12-15T02:50:35.937Z",
-    "last_fired_at": "2026-12-15T02:50:35.937Z",
-    "count": 1,
-    "closes_at": "2026-12-15T04:48:47.000Z",
-    "tournament": "minibench",
-    "kit_ref": "b544f8d4bd636d38d4f25db03ede677cbe26a767",
-    "method_version": "1.3",
-    "pending": true
-  },
-  "47354": {
-    "first_fired_at": "2026-12-15T02:50:35.937Z",
-    "last_fired_at": "2026-12-15T02:50:35.937Z",
-    "count": 1,
-    "closes_at": "2026-12-15T05:11:56.000Z",
-    "tournament": "minibench",
-    "kit_ref": "b544f8d4bd636d38d4f25db03ede677cbe26a767",
-    "method_version": "1.3",
-    "pending": true
   }
 }
