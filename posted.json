@@ -2009,5 +2009,11 @@
     "at": "2026-12-15T06:05:28.440Z",
     "hash": null,
     "reason": "closing_too_soon"
+  },
+  "47356": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-15T06:35:28.575Z",
+    "hash": null,
+    "reason": "closing_too_soon"
   }
 }
