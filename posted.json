@@ -1967,5 +1967,11 @@
     "at": "2026-12-15T02:20:27.450Z",
     "hash": null,
     "reason": "closing_too_soon"
+  },
+  "47350": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-15T03:20:27.546Z",
+    "hash": null,
+    "reason": "closing_too_soon"
   }
 }
