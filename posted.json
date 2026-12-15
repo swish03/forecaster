@@ -2015,5 +2015,17 @@
     "at": "2026-12-15T06:35:28.575Z",
     "hash": null,
     "reason": "closing_too_soon"
+  },
+  "47357": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-15T06:50:26.416Z",
+    "hash": null,
+    "reason": "closing_too_soon"
+  },
+  "47358": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-15T06:50:26.416Z",
+    "hash": null,
+    "reason": "closing_too_soon"
   }
 }
