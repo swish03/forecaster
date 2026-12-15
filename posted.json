@@ -1991,5 +1991,11 @@
     "at": "2026-12-15T04:20:24.795Z",
     "hash": null,
     "reason": "closing_too_soon"
+  },
+  "47354": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-15T04:35:26.758Z",
+    "hash": null,
+    "reason": "closing_too_soon"
   }
 }
