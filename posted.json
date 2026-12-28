@@ -2513,5 +2513,29 @@
     "at": "2026-12-28T08:05:30.822Z",
     "hash": null,
     "reason": "closing_too_soon"
+  },
+  "47598": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-28T08:35:31.027Z",
+    "hash": null,
+    "reason": "closing_too_soon"
+  },
+  "47599": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-28T08:35:31.027Z",
+    "hash": null,
+    "reason": "closing_too_soon"
+  },
+  "47600": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-28T08:35:31.027Z",
+    "hash": null,
+    "reason": "closing_too_soon"
+  },
+  "47601": {
+    "status": "skipped_unforecast",
+    "at": "2026-12-28T08:35:31.027Z",
+    "hash": null,
+    "reason": "closing_too_soon"
   }
 }
